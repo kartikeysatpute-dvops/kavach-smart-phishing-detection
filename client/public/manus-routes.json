@@ -1,6 +1,6 @@
 {
   "routes": [
-    { "path": "/", "title": "Kawach — Phishing Link Checker" },
-    { "path": "/404", "title": "Kawach — Not found" }
+    { "path": "/", "title": "Kavach — Phishing Link Checker" },
+    { "path": "/404", "title": "Kavach — Not found" }
   ]
 }
