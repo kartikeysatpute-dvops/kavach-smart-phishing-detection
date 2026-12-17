@@ -1,6 +1,6 @@
-# Kawach — Smart phishing detection
+# Kavach — Smart phishing detection
 
-Kawach is a local-first, explainable phishing-link checker. It analyzes URL structure in the browser, assigns a low/medium/high risk result, explains the signals it found, and hard-blocks dangerous patterns before a link can be opened from the result.
+Kavach is a local-first, explainable phishing-link checker. It analyzes URL structure in the browser, assigns a low/medium/high risk result, explains the signals it found, and hard-blocks dangerous patterns before a link can be opened from the result.
 
 - `pnpm dev`: development server; honors `PORT` (default 3000).
 - `pnpm build` / `pnpm start`: build and serve `dist/index.js` and `dist/public/`.

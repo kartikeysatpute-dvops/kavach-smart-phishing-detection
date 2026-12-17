@@ -1,7 +1,7 @@
-# Kawach delivery outcomes
+# Kavach delivery outcomes
 
 ## 1. Explainable phishing-link scan — complete
-- The site is named Kawach.
+- The site is named Kavach.
 - It accepts a URL, validates it, and provides an immediate check action.
 - It calculates a transparent risk score with low, medium, and high risk states.
 - It detects suspicious patterns including misleading domains, unusual subdomains, URL obfuscation, risky protocols, and embedded credentials.
@@ -18,11 +18,11 @@
 ## 3. Safer follow-up guidance — complete
 - Each scan result gives clear next-step guidance, including when not to open or share the link.
 - The interface communicates that scans happen locally, URLs are not uploaded, and the optional five-item trail stays only in the browser.
-- High-risk links are blocked inside Kawach with a visible “Kawach block active” state and explicit do-not-open guidance.
+- High-risk links are blocked inside Kavach with a visible “Kavach block active” state and explicit do-not-open guidance.
 - Password-cracker, credential-theft, keygen, and OTP-bypass lures are escalated to high risk.
 
 ## 4. Honest analysis scope — complete
-- The result explains that Kawach checks URL structure before a page loads.
+- The result explains that Kavach checks URL structure before a page loads.
 - The result explains that it does not fetch page content, query live reputation, or guarantee that a low-risk link is safe.
 - Local history storage failures do not interrupt the current scan result.
 

@@ -1,8 +1,8 @@
-# Kawach link-blocking hardening plan
+# Kavach link-blocking hardening plan
 
 ## Implementation
 
-Kawach remains a browser-only URL inspection tool. The checker will normalize and parse input defensively, reject unsupported or malformed schemes, and apply explicit hard-block rules before assigning a risk level. Hard blocks cover non-HTTPS schemes, credential-bearing URLs, deceptive brand placement, Unicode/punycode or mixed-script look-alikes, suspiciously encoded/redirecting destinations, direct IP hosts, invalid IP ranges, and credential-theft or bypass lures. A high-risk result will expose a clear blocked state and will not offer any action that could open the URL.
+Kavach remains a browser-only URL inspection tool. The checker will normalize and parse input defensively, reject unsupported or malformed schemes, and apply explicit hard-block rules before assigning a risk level. Hard blocks cover non-HTTPS schemes, credential-bearing URLs, deceptive brand placement, Unicode/punycode or mixed-script look-alikes, suspiciously encoded/redirecting destinations, direct IP hosts, invalid IP ranges, and credential-theft or bypass lures. A high-risk result will expose a clear blocked state and will not offer any action that could open the URL.
 
 The implementation stays in `client/src/pages/Home.tsx`, where the current analyzer and result UI already live. The styling changes stay in `client/src/index.css`; `TODO.md` records the outcome and `manus-routes.json` remains unchanged because the route set is unchanged. No server or external reputation API is introduced, preserving local-first privacy.
 
